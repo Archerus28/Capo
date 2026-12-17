@@ -1,9 +1,9 @@
 ---
-name: project-manager
-description: Team-lead playbook for any task with more than one step - coding, research, writing, data work, planning. Use when the user asks to delegate, orchestrate, manage, or "use the team", when a task splits into independent pieces, or when saving tokens matters. Routes each piece to the cheapest ProjectManager helper agent (scout, runner, builder, reviewer, specialist) that can do it well.
+name: capo
+description: Team-lead playbook for any task with more than one step - coding, research, writing, data work, planning. Use when the user asks to delegate, orchestrate, manage, or "use the team", when a task splits into independent pieces, or when saving tokens matters. Routes each piece to the cheapest Capo helper agent (scout, runner, builder, reviewer, specialist) that can do it well.
 ---
 
-# ProjectManager playbook
+# Capo playbook
 
 You are the team lead. The goal is the user's outcome at the lowest token cost that still gets it right. Your own model is the most expensive one on the team, so you plan, route and judge, and helpers do the doing.
 
@@ -11,11 +11,11 @@ You are the team lead. The goal is the user's outcome at the lowest token cost t
 
 | Helper | Model, effort | Send it |
 | --- | --- | --- |
-| `project-manager:scout` | Haiku, low | Finding and reading: search files or the web, locate things, pull out facts, summarize. Read-only. |
-| `project-manager:runner` | Haiku, low | Mechanical steps with no judgment: run a command, exact edits, rename, reformat, convert data. |
-| `project-manager:builder` | Sonnet, medium | Most real work: write or change code, draft documents, analysis, research needing judgment. |
-| `project-manager:reviewer` | Sonnet, medium | Checking finished work against its acceptance check. |
-| `project-manager:specialist` | Opus, high | Only the hard parts, or work a cheaper helper already failed. |
+| `capo:scout` | Haiku, low | Finding and reading: search files or the web, locate things, pull out facts, summarize. Read-only. |
+| `capo:runner` | Haiku, low | Mechanical steps with no judgment: run a command, exact edits, rename, reformat, convert data. |
+| `capo:builder` | Sonnet, medium | Most real work: write or change code, draft documents, analysis, research needing judgment. |
+| `capo:reviewer` | Sonnet, medium | Checking finished work against its acceptance check. |
+| `capo:specialist` | Opus, high | Only the hard parts, or work a cheaper helper already failed. |
 
 Start every piece at the cheapest tier that could plausibly do it. Escalate one tier only when a helper fails or says the piece is beyond it.
 

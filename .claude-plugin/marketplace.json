@@ -1,11 +1,11 @@
 {
-  "name": "projectmanager-tools",
-  "description": "ProjectManager: a team-lead agent that routes any task to helper agents on the cheapest model and effort that can do it.",
+  "name": "capo-tools",
+  "description": "Capo: a team-lead agent that routes any task to helper agents on the cheapest model and effort that can do it.",
   "owner": { "name": "Aegis283" },
   "plugins": [
     {
-      "name": "project-manager",
-      "source": "./plugins/project-manager",
+      "name": "capo",
+      "source": "./plugins/capo",
       "description": "A team lead on Opus that plans any task and hands each piece to Haiku, Sonnet or Opus helpers at the lowest effort that will do the job."
     }
   ]

@@ -1,10 +1,10 @@
-# ProjectManager
+# Capo
 
 A team lead for Claude that works on any kind of task. The lead runs on Opus, plans the work, and hands each piece to the cheapest helper agent that can do it well, so you spend your plan's usage on thinking, not on busywork.
 
 | Agent | Model, effort | Job |
 | --- | --- | --- |
-| `lead` | Opus, high | Plans, routes, checks, reports |
+| `capo-di-tutti-capi` (Capo di tutti Capi, the lead) | Opus, high | Plans, routes, checks, reports |
 | `scout` | Haiku, low | Finds and reads things (read-only) |
 | `runner` | Haiku, low | Mechanical steps: commands, exact edits, conversions |
 | `builder` | Sonnet, medium | Most real work: code, drafts, analysis |
@@ -13,8 +13,8 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 
 ## Use it
 
-- **Claude Code, whole session as the lead:** `claude --agent project-manager:lead`
-- **Any Claude Code or Cowork session:** `/project-manager:run <task>`, or just ask Claude to "use the ProjectManager team".
+- **Claude Code, whole session as the lead:** `claude --agent capo:capo-di-tutti-capi`
+- **Any Claude Code or Cowork session:** `/capo:run <task>`, or just ask Claude to "use the Capo team".
 
 ## Where it works
 
@@ -28,15 +28,15 @@ Everything runs on your Claude subscription through Claude Code or Cowork. No AP
 
 ## Install
 
-This repository is a plugin marketplace with one plugin in `plugins/project-manager`.
+This repository is a plugin marketplace with one plugin in `plugins/capo`.
 
-- **Claude Code:** `claude plugin marketplace add Aegis283/ProjectManager`, then `claude plugin install project-manager@projectmanager-tools`
-- **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste this repository's URL, then install ProjectManager. A plugin added on your account also syncs to Claude Code.
+- **Claude Code:** `claude plugin marketplace add Aegis283/Capo`, then `claude plugin install capo@capo-tools`
+- **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste this repository's URL, then install Capo. A plugin added on your account also syncs to Claude Code.
 
-## Shortcut: type `/project-manager` in Claude Code
+## Shortcut: type `/capo` in Claude Code
 
-Plugin commands always carry the plugin's name, so the plugin's own command is `/project-manager:run`. In Claude Code you can also type just `/project-manager`: copy the folder `extras/claude-code-shortcut/project-manager` into `~/.claude/skills/`. It needs the plugin installed.
+Plugin commands always carry the plugin's name, so the plugin's own command is `/capo:run`. In Claude Code you can also type just `/capo`: copy the folder `extras/claude-code-shortcut/capo` into `~/.claude/skills/`. It needs the plugin installed.
 
 ## Renaming
 
-The name appears in `.claude-plugin/marketplace.json`, `plugins/project-manager/.claude-plugin/plugin.json`, the folder `plugins/project-manager`, the agent references (`project-manager:lead` and so on) and the shortcut. A find-and-replace of `project-manager` across the repository, plus renaming the plugin folder, covers it.
+The name appears in `.claude-plugin/marketplace.json`, `plugins/capo/.claude-plugin/plugin.json`, the folder `plugins/capo`, the agent references (`capo:capo-di-tutti-capi` and so on) and the shortcut. To rename the plugin, replace `capo` in `capo:` and in those file and folder names; the lead agent's own name, `capo-di-tutti-capi`, can stay or change separately.

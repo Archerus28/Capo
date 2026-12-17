@@ -30,5 +30,5 @@ Everything runs on your Claude subscription through Claude Code or Cowork. No AP
 
 This repository is a plugin marketplace with one plugin in `plugins/project-manager`.
 
-- **Claude Code:** `claude plugin marketplace add <owner>/ProjectManager`, then `claude plugin install project-manager@projectmanager-tools`
+- **Claude Code:** `claude plugin marketplace add Aegis283/ProjectManager`, then `claude plugin install project-manager@projectmanager-tools`
 - **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste this repository's URL, then install ProjectManager. A plugin added on your account also syncs to Claude Code.

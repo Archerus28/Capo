@@ -1,0 +1,9 @@
+{
+  "name": "project-manager",
+  "displayName": "ProjectManager",
+  "version": "1.0.0",
+  "description": "A team lead that plans any task and routes each piece to helper agents on the cheapest model and effort that can do it well: Haiku for lookups and mechanical work, Sonnet for normal work and review, Opus only for the hard parts.",
+  "author": { "name": "Brian" },
+  "license": "MIT",
+  "keywords": ["orchestration", "delegation", "subagents", "cost", "team-lead"]
+}

@@ -1,5 +1,5 @@
 ---
-name: runner
+name: soldato-runner
 description: Cheap helper for mechanical work (Haiku, low effort). Use for well-specified, low-judgment steps - running a command and reporting the output, renaming, reformatting, moving files, applying an exact edit, converting data between formats, filling a template.
 model: haiku
 effort: low

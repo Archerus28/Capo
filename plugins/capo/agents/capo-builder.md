@@ -1,5 +1,5 @@
 ---
-name: builder
+name: capo-builder
 description: Mid-tier helper for normal work (Sonnet, medium effort). Use for most real work - writing or changing code, drafting documents, emails and plans, analysis of data or options, research that needs judgment, and multi-step tasks with clear goals.
 model: sonnet
 effort: medium

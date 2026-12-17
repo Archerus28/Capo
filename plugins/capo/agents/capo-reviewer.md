@@ -1,5 +1,5 @@
 ---
-name: reviewer
+name: capo-reviewer
 description: Mid-tier checker (Sonnet, medium effort). Use after a helper finishes important work, to verify it against the brief's acceptance check - run the tests, re-read the output, spot errors, gaps and made-up facts. Read-only apart from running checks.
 model: sonnet
 effort: medium

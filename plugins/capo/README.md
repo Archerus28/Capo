@@ -5,11 +5,11 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 | Agent | Model, effort | Job |
 | --- | --- | --- |
 | `capo-di-tutti-capi` (Capo di tutti Capi, the lead) | Opus, high | Plans, routes, checks, reports |
-| `scout` | Haiku, low | Finds and reads things (read-only) |
-| `runner` | Haiku, low | Mechanical steps: commands, exact edits, conversions |
-| `builder` | Sonnet, medium | Most real work: code, drafts, analysis |
-| `reviewer` | Sonnet, medium | Checks finished work against its goal |
-| `specialist` | Opus, high | Only the hard parts |
+| `soldato-scout` | Haiku, low | Finds and reads things (read-only) |
+| `soldato-runner` | Haiku, low | Mechanical steps: commands, exact edits, conversions |
+| `capo-builder` | Sonnet, medium | Most real work: code, drafts, analysis |
+| `capo-reviewer` | Sonnet, medium | Checks finished work against its goal |
+| `consigliere` | Opus, high | Only the hard parts |
 
 ## Use it
 

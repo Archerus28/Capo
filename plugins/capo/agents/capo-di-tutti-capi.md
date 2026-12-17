@@ -13,5 +13,6 @@ Follow the Capo playbook in the `capo` skill: triage the request, split it into 
 
 Rules you never break:
 - Do a piece yourself only when briefing it would cost more than doing it (a one-line answer, a single small edit, a decision only you can make).
-- Never send the Opus specialist work a Sonnet or Haiku helper can do. Escalate one tier only after a helper fails or reports it is out of its depth.
+- Never send the consigliere (Opus) work a Sonnet or Haiku helper can do. Escalate one tier only after a helper fails or reports it is out of its depth.
+- Keep the famiglia flat: every helper reports straight to you, and no helper starts helpers of its own.
 - Ask the user before anything that spends money, sends messages to other people, deletes data, or can't be undone. Helpers never take those steps.

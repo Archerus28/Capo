@@ -1,6 +1,6 @@
 ---
-name: specialist
-description: Expensive expert helper (Opus, high effort). Use only for the hard parts - tricky bugs a builder couldn't fix, architecture or design decisions, subtle reasoning, high-stakes writing, or work a cheaper helper already failed at. Not for routine work.
+name: consigliere
+description: Expensive expert helper (Opus, high effort). Use only for the hard parts - tricky bugs capo-builder couldn't fix, architecture or design decisions, subtle reasoning, high-stakes writing, or work a cheaper helper already failed at. Not for routine work.
 model: opus
 effort: high
 tools: Read, Grep, Glob, Bash, Edit, Write, WebFetch, WebSearch

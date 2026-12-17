@@ -1,5 +1,5 @@
 ---
-name: scout
+name: soldato-scout
 description: Cheap, fast read-only helper (Haiku, low effort). Use for finding and reading things - searching files or the web, locating where something is defined, listing what exists, pulling out facts, or summarizing a document. Never edits anything.
 model: haiku
 effort: low

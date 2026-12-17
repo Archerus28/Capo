@@ -1,5 +1,5 @@
 ---
-description: Start the Capo team lead on any task. The lead plans it and routes each piece to the cheapest helper agent that can do it.
+description: Run a task with the Capo team. This session leads and routes each piece to the cheapest helper agent that can do it.
 argument-hint: <task>
 ---
 
@@ -7,6 +7,8 @@ Run this task with the Capo team:
 
 $ARGUMENTS
 
-- If you are already running as the `capo:capo-di-tutti-capi` agent, follow the `capo` skill's playbook yourself.
-- Otherwise, if you can start agents, hand the whole task, word for word, to the `capo:capo-di-tutti-capi` agent, which runs on Opus and routes the pieces to the cheaper helpers. Relay its result to the user, and pass on any question it asks the user.
-- If agents aren't available here (for example in a regular claude.ai chat), follow the `capo` skill's playbook yourself and tell the user that the cheaper helpers only run in Claude Code or Cowork.
+If no task was given above, ask the user what they want done and stop.
+
+You are the lead. Follow the `capo:capo` skill's playbook yourself and dispatch pieces straight to the Capo helpers. Do not hand the task to `capo:capo-di-tutti-capi`: as a subagent it cannot start helpers, so the routing would silently collapse into one expensive agent doing everything.
+
+If you cannot start agents here, do each piece yourself and tell the user the cheaper helpers only run in Claude Code or Cowork.

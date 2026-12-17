@@ -14,7 +14,7 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 ## Use it
 
 - **Claude Code, whole session as the lead:** `claude --agent capo:capo-di-tutti-capi`
-- **Any Claude Code or Cowork session:** `/capo:run <task>`, or just ask Claude to "use the Capo team".
+- **Any Claude Code or Cowork session:** `/capo:run <task>`, or just ask Claude to "use the Capo team". Here the session itself is the lead, on whatever model it runs, and dispatches the helpers directly (a subagent cannot start other subagents, so the lead agent only works as a main session).
 
 ## Where it works
 
@@ -24,7 +24,7 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 
 ## Cost and data
 
-Everything runs on your Claude subscription through Claude Code or Cowork. No API key, paid credits or outside model is needed. The plugin sends no data anywhere itself and has no hooks, scripts or connectors; it is only Markdown instructions.
+Everything runs on your Claude subscription through Claude Code or Cowork. No API key, paid credits or outside model is needed. The plugin has no hooks, scripts or connectors; it is only Markdown instructions. Helpers do have web search and fetch tools, and their safety rules (no spending, sending, publishing or deleting without being told) are instructions, not enforced limits.
 
 ## Install
 

@@ -28,5 +28,5 @@ Everything runs on your Claude subscription through Claude Code or Cowork. No AP
 
 ## Install
 
-- **Claude Code:** `claude plugin marketplace add Aegis283/Capo`, then `claude plugin install capo@capo-tools`, or in one step: `/plugin install capo --marketplace Aegis283/Capo`
+- **Claude Code:** `claude plugin marketplace add Archerus28/Capo`, then `claude plugin install capo@capo-tools`, or in one step: `/plugin install capo --marketplace Archerus28/Capo`
 - **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste the repository's URL, then install Capo.

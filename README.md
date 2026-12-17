@@ -30,7 +30,7 @@ Everything runs on your Claude subscription through Claude Code or Cowork. No AP
 
 This repository is a plugin marketplace with one plugin in `plugins/capo`.
 
-- **Claude Code:** `claude plugin marketplace add Aegis283/Capo`, then `claude plugin install capo@capo-tools`
+- **Claude Code:** `claude plugin marketplace add Archerus28/Capo`, then `claude plugin install capo@capo-tools`
 - **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste this repository's URL, then install Capo. A plugin added on your account also syncs to Claude Code.
 
 ## Shortcut: type `/capo` in Claude Code

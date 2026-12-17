@@ -1,7 +1,7 @@
 {
   "name": "capo-tools",
   "description": "Capo: a team-lead agent that routes any task to helper agents on the cheapest model and effort that can do it.",
-  "owner": { "name": "Aegis283" },
+  "owner": { "name": "Archerus28" },
   "plugins": [
     {
       "name": "capo",

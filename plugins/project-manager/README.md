@@ -14,7 +14,7 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 ## Use it
 
 - **Claude Code, whole session as the lead:** `claude --agent project-manager:lead`
-- **Any Claude Code or Cowork session:** `/project-manager:delegate <task>`, or just ask Claude to "use the ProjectManager team".
+- **Any Claude Code or Cowork session:** `/project-manager:run <task>`, or just ask Claude to "use the ProjectManager team".
 
 ## Where it works
 

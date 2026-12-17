@@ -14,7 +14,7 @@ A team lead for Claude that works on any kind of task. The lead runs on Opus, pl
 ## Use it
 
 - **Claude Code, whole session as the lead:** `claude --agent project-manager:lead`
-- **Any Claude Code or Cowork session:** `/project-manager:delegate <task>`, or just ask Claude to "use the ProjectManager team".
+- **Any Claude Code or Cowork session:** `/project-manager:run <task>`, or just ask Claude to "use the ProjectManager team".
 
 ## Where it works
 
@@ -32,3 +32,11 @@ This repository is a plugin marketplace with one plugin in `plugins/project-mana
 
 - **Claude Code:** `claude plugin marketplace add Aegis283/ProjectManager`, then `claude plugin install project-manager@projectmanager-tools`
 - **claude.ai and Cowork:** Customize > Plugins > Add > Add marketplace, paste this repository's URL, then install ProjectManager. A plugin added on your account also syncs to Claude Code.
+
+## Shortcut: type `/project-manager` in Claude Code
+
+Plugin commands always carry the plugin's name, so the plugin's own command is `/project-manager:run`. In Claude Code you can also type just `/project-manager`: copy the folder `extras/claude-code-shortcut/project-manager` into `~/.claude/skills/`. It needs the plugin installed.
+
+## Renaming
+
+The name appears in `.claude-plugin/marketplace.json`, `plugins/project-manager/.claude-plugin/plugin.json`, the folder `plugins/project-manager`, the agent references (`project-manager:lead` and so on) and the shortcut. A find-and-replace of `project-manager` across the repository, plus renaming the plugin folder, covers it.

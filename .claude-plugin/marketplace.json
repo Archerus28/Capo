@@ -1,7 +1,7 @@
 {
   "name": "projectmanager-tools",
   "description": "ProjectManager: a team-lead agent that routes any task to helper agents on the cheapest model and effort that can do it.",
-  "owner": { "name": "Brian" },
+  "owner": { "name": "Aegis283" },
   "plugins": [
     {
       "name": "project-manager",
